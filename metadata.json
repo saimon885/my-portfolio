@@ -1,0 +1,6 @@
+
+{
+  "name": "Ayan Sujon - MERN Stack Portfolio",
+  "description": "A premium, AI-powered portfolio for a professional MERN stack developer, featuring interactive projects, skill visualization, and a Gemini-powered personal assistant.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
