@@ -17,23 +17,23 @@ const About: React.FC = () => {
   return (
     <section
       id="about"
-      className="py-24 md:py-32 max-w-6xl mx-auto px-6 relative"
+      className="py-16 md:py-20 max-w-6xl mx-auto px-6 relative"
       data-aos="fade-up"
       data-aos-duration="800"
     >
       {/* Section Header */}
-      <div className="mb-14 max-w-2xl">
+      <div className="mb-9 md:mb-10 max-w-2xl">
         <span className="inline-flex items-center gap-3 text-[11px] font-black uppercase tracking-[0.4em] text-[color:var(--accent-on-surface)]">
           About Me
           <span className="h-px w-10 bg-gradient-to-r from-indigo-500 to-transparent" />
         </span>
-        <h2 className="mt-3 text-3xl sm:text-4xl md:text-[2.75rem] font-black text-[color:var(--fg-strong)] tracking-tight leading-[1.15]">
+        <h2 className="mt-2.5 text-3xl sm:text-4xl md:text-[2.65rem] font-black text-[color:var(--fg-strong)] tracking-tight leading-[1.15]">
           Developer focused on clean architecture &amp;{" "}
           <span className="hero-name-gradient">reliable products</span>.
         </h2>
       </div>
 
-      <div className="grid lg:grid-cols-[360px_1fr] gap-10 lg:gap-14 items-start">
+      <div className="grid lg:grid-cols-[350px_1fr] gap-8 lg:gap-12 items-start">
         {/* Left Column: Clean Executive Portrait Card */}
         <div
           className="lg:sticky lg:top-28 w-full max-w-sm mx-auto lg:mx-0"
@@ -87,11 +87,10 @@ const About: React.FC = () => {
                 </div>
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-[color:var(--fg-muted)] font-medium">
-                    Experience
+                    Education
                   </span>
                   <span className="font-semibold text-[color:var(--fg-strong)]">
-                    {BIO.stats.experience} &middot; {BIO.stats.projects}{" "}
-                    Projects
+                    Diploma in CST (Ongoing)
                   </span>
                 </div>
               </div>
@@ -181,7 +180,7 @@ const About: React.FC = () => {
         </div>
 
         {/* Right Column: Clean, Scannable Narrative + Focus + Education */}
-        <div className="space-y-10" data-aos="fade-up" data-aos-delay="150">
+        <div className="space-y-7" data-aos="fade-up" data-aos-delay="150">
           {/* Concise Bio */}
           <div className="space-y-4 text-[color:var(--fg)] text-base leading-relaxed font-normal">
             <p>

@@ -149,13 +149,13 @@ const Skills: React.FC = () => {
   return (
     <section
       id="skills"
-      className="py-24 md:py-28 bg-[color:var(--surface-2)] border-y border-[color:var(--border-subtle)] relative overflow-hidden"
+      className="py-16 md:py-20 bg-[color:var(--surface-2)] border-y border-[color:var(--border-subtle)] relative overflow-hidden"
     >
-      <div className="max-w-7xl mx-auto px-6 mb-12 text-center space-y-3">
+      <div className="max-w-7xl mx-auto px-6 mb-8 text-center space-y-2.5">
         <span className="inline-flex items-center gap-3 text-[11px] font-black uppercase tracking-[0.4em] text-[color:var(--accent-on-surface)]">
           Technical Stack
         </span>
-        <h2 className="text-3xl sm:text-4xl md:text-[2.75rem] font-black text-[color:var(--fg-strong)] tracking-tight leading-tight">
+        <h2 className="text-3xl sm:text-4xl md:text-[2.65rem] font-black text-[color:var(--fg-strong)] tracking-tight leading-tight">
           Skills &amp; <span className="hero-name-gradient">Technologies</span>.
         </h2>
         <p className="text-sm md:text-base text-[color:var(--fg-muted)] max-w-xl mx-auto font-medium">
@@ -164,7 +164,7 @@ const Skills: React.FC = () => {
       </div>
 
       {/* Dual-Direction Auto-Sliding Technology Rows */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-3">
         <MarqueeRow items={topRow} direction="left" />
         <MarqueeRow items={bottomRow} direction="right" />
       </div>

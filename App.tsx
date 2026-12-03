@@ -95,9 +95,9 @@ const App: React.FC = () => {
       </main>
 
       {/* Enhanced Footer */}
-      <footer className="pt-20 pb-12 bg-[color:var(--surface-1)] border-t border-[color:var(--border-subtle)] relative z-10">
+      <footer className="pt-14 pb-8 bg-[color:var(--surface-1)] border-t border-[color:var(--border-subtle)] relative z-10">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="grid lg:grid-cols-4 gap-12 mb-16">
+          <div className="grid lg:grid-cols-4 gap-8 lg:gap-10 mb-10">
             <div className="lg:col-span-2 space-y-5">
               <a href="#home" className="inline-flex items-center gap-2.5 group">
                 <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center font-black text-white keep-on-gradient text-sm shadow-md shadow-indigo-600/25">
@@ -264,7 +264,7 @@ const App: React.FC = () => {
             </div>
           </div>
 
-          <div className="pt-8 border-t border-[color:var(--border-subtle)] flex flex-col md:flex-row justify-between items-center gap-4">
+          <div className="pt-6 border-t border-[color:var(--border-subtle)] flex flex-col md:flex-row justify-between items-center gap-4">
             <span className="text-[11px] font-bold text-[color:var(--fg-muted)] tracking-wide">
               &copy; {new Date().getFullYear()} {BIO.name}. All rights reserved.
             </span>

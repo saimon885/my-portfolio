@@ -78,7 +78,7 @@ const Hero: React.FC = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden mesh-gradient"
+      className="relative min-h-[86vh] flex items-center pt-24 pb-12 overflow-hidden mesh-gradient"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute -top-24 left-1/2 -translate-x-1/2 h-[520px] w-[520px] rounded-full bg-indigo-500/[0.04] blur-[120px]" />
@@ -87,7 +87,7 @@ const Hero: React.FC = () => {
       </div>
 
       <div className="max-w-7xl mx-auto px-6 w-full relative">
-        <div className="grid lg:grid-cols-[88px_1fr_88px] gap-8 items-center">
+        <div className="grid lg:grid-cols-[88px_1fr_88px] gap-6 lg:gap-8 items-center">
           {/* Left Stack - Frontend */}
           <div className="flex lg:flex-col flex-row flex-wrap items-center justify-center gap-4 order-2 lg:order-1 overflow-visible relative">
             <span className="hidden lg:block absolute -top-8 left-1/2 -translate-x-1/2 text-[9px] font-black uppercase tracking-[0.35em] text-[color:var(--accent-on-surface)] whitespace-nowrap">
@@ -99,9 +99,9 @@ const Hero: React.FC = () => {
           </div>
 
           {/* Center Content */}
-          <div className="text-center space-y-7 animate-fade-in opacity-100 transition-all duration-1000 order-1 lg:order-2 relative z-30">
+          <div className="text-center space-y-6 animate-fade-in opacity-100 transition-all duration-1000 order-1 lg:order-2 relative z-30">
             {/* Status Pill */}
-            <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full status-pill-emerald text-[11px] font-bold tracking-wide shadow-sm">
+            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full status-pill-emerald text-[11px] font-bold tracking-wide shadow-sm">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
@@ -110,94 +110,31 @@ const Hero: React.FC = () => {
             </div>
 
             {/* Main Heading */}
-            <div className="space-y-3">
-              <h1 className="text-4xl sm:text-6xl md:text-7xl font-black tracking-tight text-[color:var(--fg-strong)] leading-[1.08]">
+            <div className="space-y-2.5">
+              <h1 className="text-4xl sm:text-5xl md:text-[3.25rem] font-black tracking-tight text-[color:var(--fg-strong)] leading-[1.06]">
                 <span>Hi, I&apos;m </span>
                 <span className="hero-name-gradient">{BIO.name}</span>
               </h1>
-              <p className="text-lg sm:text-xl md:text-2xl font-bold text-[color:var(--accent-on-surface)]">
-                {BIO.role}
+              <p className="text-base sm:text-lg md:text-xl font-bold text-[color:var(--accent-on-surface)] tracking-tight uppercase">
+                {BIO.role} &middot;
               </p>
             </div>
 
-            {/* Core Values Badges */}
-            <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">
-              {[
-                {
-                  label: "Clean Code",
-                  icon: (
-                    <svg
-                      viewBox="0 0 24 24"
-                      className="h-3.5 w-3.5"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M8 9l-3 3 3 3M16 9l3 3-3 3"
-                      />
-                    </svg>
-                  ),
-                },
-                {
-                  label: "Scalable Architecture",
-                  icon: (
-                    <svg
-                      viewBox="0 0 24 24"
-                      className="h-3.5 w-3.5"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M12 2a7 7 0 00-4 12.7V17a1 1 0 001 1h6a1 1 0 001-1v-2.3A7 7 0 0012 2z"
-                      />
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M9 21h6"
-                      />
-                    </svg>
-                  ),
-                },
-                {
-                  label: "Production Ready",
-                  icon: (
-                    <svg
-                      viewBox="0 0 24 24"
-                      className="h-3.5 w-3.5"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M20 6 9 17l-5-5"
-                      />
-                    </svg>
-                  ),
-                },
-              ].map((c) => (
-                <span
-                  key={c.label}
-                  className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass border border-[color:var(--chip-border)] bg-[color:var(--chip-bg)] text-[11px] font-bold text-[color:var(--chip-text)] shadow-sm"
-                >
-                  <span className="text-[color:var(--accent-on-surface)]">
-                    {c.icon}
+            {/* Clean Minimal Value Highlights */}
+            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-semibold text-[color:var(--fg-muted)]">
+              {["Clean Architecture", "Scalable APIs", "Production Ready"].map(
+                (label) => (
+                  <span key={label} className="inline-flex items-center gap-2">
+                    <span className="h-1.5 w-1.5 rounded-full bg-indigo-500" />
+                    <span>{label}</span>
                   </span>
-                  {c.label}
-                </span>
-              ))}
+                ),
+              )}
             </div>
 
-            {/* Bio Tagline */}
-            <p className="text-sm md:text-base text-[color:var(--fg-muted)] max-w-2xl mx-auto leading-relaxed font-medium">
-              {BIO.tagline}. {BIO.description}
+            {/* Concise Bio */}
+            <p className="text-sm md:text-base text-[color:var(--fg-muted)] max-w-xl mx-auto leading-relaxed font-medium">
+              {BIO.description}
             </p>
 
             {/* CTAs */}

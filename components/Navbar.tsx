@@ -165,12 +165,12 @@ const Navbar: React.FC = () => {
         />
       </div>
 
-      <nav className="fixed top-0 left-0 right-0 z-[100] transition-all duration-500 px-4 sm:px-6 py-5">
+      <nav className="fixed top-0 left-0 right-0 z-[100] transition-all duration-500 px-4 sm:px-6 py-3.5 sm:py-4">
         <div
           className={`max-w-6xl mx-auto flex items-center transition-all duration-500 ${
             scrolled
-              ? "surface-card py-3 px-6 sm:px-8 rounded-full shadow-xl"
-              : "py-3 px-3"
+              ? "surface-card py-2.5 px-5 sm:px-7 rounded-full shadow-xl"
+              : "py-2 px-2"
           }`}
         >
           <a href="#home" className="group flex items-center gap-3 shrink-0">

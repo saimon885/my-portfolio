@@ -18,12 +18,6 @@ export const BIO = {
   location: "Chandpur, Bangladesh",
   resumeDriveFileId: "1h9P32eEthErge7ewB1-1Fojq5wJg4kq0",
   cvDriveFileId: "1qmYHQhPi7w004vfBD9WQTKmQh4s3bD4Y",
-  stats: {
-    experience: "2+ Years",
-    projects: "15+",
-    technologies: "14+",
-    dedication: "100%",
-  },
 };
 
 export const RESUME_PREVIEW_URL = `https://drive.google.com/file/d/${BIO.resumeDriveFileId}/preview`;
@@ -71,17 +65,18 @@ export const HERO_TECH_RIGHT: HeroTech[] = [
     name: "Express.js",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
   },
-  {
-    name: "MongoDB",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
-  },
+
   {
     name: "PostgreSQL",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
   },
   {
-    name: "Prisma",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg",
+    name: "MongoDB",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+  },
+  {
+    name: "Redis",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg",
   },
 ];
 

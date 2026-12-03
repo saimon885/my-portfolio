@@ -40,17 +40,17 @@ const Contact: React.FC = () => {
   return (
     <section
       id="contact"
-      className="py-24 md:py-32 bg-[color:var(--surface-2)] border-t border-[color:var(--border-subtle)] relative"
+      className="py-16 md:py-20 bg-[color:var(--surface-2)] border-t border-[color:var(--border-subtle)] relative"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-96 h-96 rounded-full bg-indigo-500/5 blur-[120px]" />
       </div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Left Column: Contact Info & Value Prop */}
-          <div className="space-y-8" data-aos="fade-up">
-            <div className="space-y-4">
+          <div className="space-y-6" data-aos="fade-up">
+            <div className="space-y-3">
               <span className="inline-flex items-center gap-3 text-[11px] font-black uppercase tracking-[0.45em] text-[color:var(--accent-on-surface)]">
                 Get In Touch
                 <span className="h-px w-10 bg-gradient-to-r from-indigo-500 to-transparent" />
@@ -265,11 +265,11 @@ const Contact: React.FC = () => {
 
           {/* Right Column: Interactive Contact Form */}
           <div
-            className="surface-card p-6 sm:p-8 rounded-3xl relative"
+            className="surface-card p-5 sm:p-7 rounded-3xl relative"
             data-aos="fade-up"
             data-aos-delay="150"
           >
-            <h3 className="text-xl font-bold text-[color:var(--fg-strong)] mb-6">
+            <h3 className="text-xl font-bold text-[color:var(--fg-strong)] mb-5">
               Send Me a Direct Message
             </h3>
 
